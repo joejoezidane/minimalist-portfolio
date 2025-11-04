@@ -1,0 +1,401 @@
+{
+  "$schema": "https://jsonresume.org/schema",
+  "basics": {
+    "name": "Joel Hernandez",
+    "label": "Senior Web Developer",
+    "summary": "I'm Joel Hernandez. I have 12 years working in the web development area, with experience in different industries such as Call Center, Airlines, IT Consulting, Tourism, and Financing/Retail services. Recently I worked the last year and a half in a company called Epay North America, as Senior Web Developer. I am a person who is motivated and enthusiastic who likes new challenges and adopts an excellent approach to achieve success in all the projects. I like to work on complex projects that have potential for learning and challenge.",
+    "website": "https://backoffice.epayworldwide.com",
+    "location": {
+      "countryCode": "SV"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "joelhernandez",
+        "url": "https://www.linkedin.com/in/joelhernandez"
+      },
+      {
+        "network": "GitHub",
+        "username": "joelhernandez",
+        "url": "https://github.com/joelhernandez"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "I-Strategies",
+      "position": "Programming Analyst",
+      "startDate": "",
+      "endDate": "",
+      "summary": "Main technologies: ASP, Oracle",
+      "highlights": [
+        "ASP",
+        "Oracle",
+        "Telerik",
+        "VB.net",
+        "HTML4",
+        "CSS3"
+      ]
+    },
+    {
+      "name": "Epay North America, a Division of Euronet Worldwide",
+      "position": "Senior Web Developer",
+      "startDate": "",
+      "endDate": "",
+      "summary": "Main technologies: Angular 2/9/10",
+      "highlights": [
+        "Angular 2/9/10",
+        "Node.js",
+        "C#",
+        "SQL Server",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "jQuery",
+        "Kendo UI",
+        "Bootstrap",
+        "Selenium",
+        "ActiveBatch",
+        "Git"
+      ]
+    },
+    {
+      "name": "Paradise Solutions El Salvador",
+      "position": "Web Developer",
+      "startDate": "",
+      "endDate": "",
+      "summary": "Main technologies: PHP, Mysql",
+      "highlights": [
+        "PHP",
+        "Mysql",
+        "jQuery",
+        "JavaScript",
+        "Bootstrap",
+        "HTML5",
+        "CSS3",
+        "Adobe Photoshop",
+        "Adobe Dreamweaver"
+      ]
+    },
+    {
+      "name": "Advanced IT Consulting Services Corp ",
+      "position": "IT Consultant",
+      "startDate": "May 2017",
+      "endDate": "February 2018",
+      "summary": "Main technologies: Microsoft Office, Azure, C#, Xamarin, SQL Server",
+      "highlights": [
+        "Microsoft Office",
+        "Azure",
+        "Xamarin",
+        "Android",
+        "C#",
+        "Javascript",
+        "Bootstrap",
+        "HTML5",
+        "CSS3",
+        "SQL Server"
+      ]
+    },
+    {
+      "name": "Veca Airlines",
+      "position": "Project Analyst",
+      "startDate": "July 2014",
+      "endDate": "January 2017",
+      "summary": "Main technologies: Project Management",
+      "highlights": [
+        "Project Management",
+        "Booking Engine Administration"
+      ]
+    },
+    {
+      "name": "Veca Airlines",
+      "position": "System  Analyst",
+      "startDate": "October 2013",
+      "endDate": "July 2014",
+      "summary": "Main technologies: PHP, Mysql, SQL Server",
+      "highlights": [
+        "PHP",
+        "Mysql",
+        "SQL Server",
+        "Windows Server",
+        "Linux",
+        "FTP",
+        "Apache",
+        "IIS",
+        "Project Management",
+        "Booking Engine Administration"
+      ]
+    },
+    {
+      "name": "Transactel El Salvador/Telus International El Salvador",
+      "position": "Web Developer",
+      "startDate": "April 2009",
+      "endDate": "September 2013",
+      "summary": "Main technologies: PHP, Mysql, Javascript, jQuery",
+      "highlights": [
+        "PHP",
+        "Mysql",
+        "Javascript",
+        "jQuery",
+        "Apache",
+        "Linux",
+        "Drupal",
+        "CSS3",
+        "HTML5"
+      ]
+    },
+    {
+      "name": "RT+ Arquitectos",
+      "position": "Webmaster",
+      "startDate": "November 2007",
+      "endDate": "Abril 2009",
+      "summary": "Main technologies: PHP, HTML, Javascript",
+      "highlights": [
+        "PHP",
+        "HTML",
+        "Javascript",
+        "Apache",
+        "Adobe Photoshop"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Ebo Portal",
+      "startDate": "Jul 2021 - Aug 2021",
+      "description": "Is a web portal that offers Epay's distributors the chance to manage financial operations. I was in charge of the creation of the following modules using Angular 10: Automation Rules: CRUD for rules that will be keys for searching in an external database. Automation Staging: Extended CRUD with Master and Children records, that will provide the opportunity to submit multiple payments for approval, that were found using the rules created in the previous module (Automation Rules).",
+      "url": "https://backoffice.epayworldwide.com",
+      "keywords": [
+        "Angular",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "C#",
+        "SQL Server"
+      ]
+    },
+    {
+      "name": "Sodexo",
+      "startDate": "Oct 2020 – Aug 2021",
+      "description": "Epay provides Sodexo a rewards program in which Sodexo managers may order gift cards for their employees through a website. Implementation of multiple requirements for the Sodexo application. Using technologies like AngularJS, Javascript, HTML, JSON, SQL Server.",
+      "url": "https://sodexo.epayworldwide.com",
+      "keywords": [
+        "Angular",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "C#",
+        "SQL Server"
+      ]
+    },
+    {
+      "name": "Webpos",
+      "startDate": "Jul 2020 – Aug 2021",
+      "description": "Implementation of multiple requirements for the Webpos application. Using technologies like AngularJS, Javascript, HTML, JSON, SQL Server.",
+      "url": "https://epaywebpos.epayworldwide.com/",
+      "keywords": [
+        "Angular",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "C#",
+        "SQL Server"
+      ]
+    },
+    {
+      "name": "Unit Testing Automation with Selenium and Test Manager 2015 ",
+      "startDate": "Sep 2020 – Dec 2020",
+      "description": "Unit testing Automation for applications such as Webpos and Sodexo. This was an Internal Application, not exposed to public. The image is a reference, not an actual capture of the working application.",
+      "url": "https://epaywebpos.epayworldwide.com/",
+      "keywords": [
+        "Microsoft Test Manager",
+        "C#",
+        "javascript",
+        "HTML5",
+        "CSS3",
+        "Firefox",
+        "Chrome"
+      ]
+    },
+    {
+      "name": "Signup Portal",
+      "startDate": "Mar 2020 – Jul 2020",
+      "description": "Implementation of multiple requirements for the Signup Portal application in Australia.",
+      "url": "https://epaywebpos.epayworldwide.com/",
+      "keywords": [
+        "Angular2",
+        "C#",
+        "javascript",
+        "HTML5",
+        "CSS3",
+        "SQL Server"
+      ]
+    },
+    {
+      "name": "Paradise Hub",
+      "startDate": "Dec 2019 - Mar 2020",
+      "description": "Web Manager for Internal and External Applications. User Control. Authentication. Categories, Groups and Applications controls.",
+      "url": "https://hub.paradisesolutions.com/",
+      "keywords": [
+        "PHP",
+        "Mysql",
+        "javascript",
+        "HTML5",
+        "CSS3"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "ASP"
+    },
+    {
+      "name": "ActiveBatch"
+    },
+    {
+      "name": "Adobe Dreamweaver"
+    },
+    {
+      "name": "Adobe Photoshop"
+    },
+    {
+      "name": "Android"
+    },
+    {
+      "name": "Angular"
+    },
+    {
+      "name": "Angular 2/9/10"
+    },
+    {
+      "name": "Angular2"
+    },
+    {
+      "name": "Apache"
+    },
+    {
+      "name": "Azure"
+    },
+    {
+      "name": "Booking Engine Administration"
+    },
+    {
+      "name": "Bootstrap"
+    },
+    {
+      "name": "C#"
+    },
+    {
+      "name": "CSS"
+    },
+    {
+      "name": "CSS3"
+    },
+    {
+      "name": "Chrome"
+    },
+    {
+      "name": "Drupal"
+    },
+    {
+      "name": "FTP"
+    },
+    {
+      "name": "Firefox"
+    },
+    {
+      "name": "Git"
+    },
+    {
+      "name": "HTML"
+    },
+    {
+      "name": "HTML4"
+    },
+    {
+      "name": "HTML5"
+    },
+    {
+      "name": "IIS"
+    },
+    {
+      "name": "JavaScript"
+    },
+    {
+      "name": "Javascript"
+    },
+    {
+      "name": "Kendo UI"
+    },
+    {
+      "name": "Linux"
+    },
+    {
+      "name": "Microsoft Office"
+    },
+    {
+      "name": "Microsoft Test Manager"
+    },
+    {
+      "name": "Mysql"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Oracle"
+    },
+    {
+      "name": "PHP"
+    },
+    {
+      "name": "Project Management"
+    },
+    {
+      "name": "SQL Server"
+    },
+    {
+      "name": "Selenium"
+    },
+    {
+      "name": "Telerik"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "VB.net"
+    },
+    {
+      "name": "Windows Server"
+    },
+    {
+      "name": "Xamarin"
+    },
+    {
+      "name": "jQuery"
+    },
+    {
+      "name": "javascript"
+    }
+  ],
+  "education": [
+    {
+      "institution": "",
+      "area": "",
+      "studyType": "",
+      "startDate": "",
+      "endDate": ""
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Professional"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Native"
+    }
+  ]
+}

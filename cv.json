@@ -1,0 +1,693 @@
+{
+  "$schema": "https://jsonresume.org/schema",
+  "basics": {
+    "name": "Joel Hernandez",
+    "label": "Full Stack Developer",
+    "image": "profilepic.jpg",
+    "email": "joel_99_sv@yahoo.com",
+    "phone": "(503) 7000-4310",
+    "summary": "With more than 17 years working in the Software Development Industry, I consider myself a motivated and enthusiastic person who likes new challenges and adopts an excellent approach to achieve success in all the projects. I like to work on complex projects that have potential for learning and challenge.",
+    "website": "https://backoffice.epayworldwide.com",
+    "location": {
+      "address": "Colonia Santa Lucía, Pasaje M, Casa #157",
+      "postalCode": "01117",
+      "city": "Ilopango",
+      "countryCode": "SV",
+      "region": "San Salvador"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "joelalbertohernandez",
+        "url": "https://www.linkedin.com/in/joelalbertohernandez"
+      },
+      {
+        "network": "GitHub",
+        "username": "joejoezidane",
+        "url": "https://github.com/joejoezidane/"
+      }
+    ]
+  },
+  "work": [
+     {
+      "name": "Crowley",
+      "position": "Software Engineer II",
+      "startDate": "Oct 2024",
+      "endDate": "",
+      "summary": "Main technologies: C#, Angular, PostgreSQL",
+      "highlights": [
+        "C#",
+        "Angular",
+        "PostgreSQL",
+        "GitHub",
+        "Jira",
+        "AWS"
+      ]
+    },
+     {
+      "name": "The Office Gurus",
+      "position": "Tier 2 Developer",
+      "startDate": "Aug 2022",
+      "endDate": "Jul 2024",
+      "summary": "Main technologies: ASP, C#, SQL Server",
+      "highlights": [
+        "ASP",
+        "Vb.net",
+        "C#",
+        "SQL Server",
+        ".Net Core 6",
+        "React",
+        "TFS",
+        "Git",
+        "Azure Devops"
+      ]
+    },
+    {
+      "name": "I-Strategies",
+      "position": "Programming Analyst",
+      "startDate": "Sep 2021",
+      "endDate": "Jul 2022",
+      "summary": "Main technologies: ASP, Oracle",
+      "highlights": [
+        "ASP",
+        "Oracle",
+        "Telerik",
+        "VB.net",
+        "HTML4",
+        "CSS3"
+      ]
+    },
+    {
+      "name": "Epay North America, a Division of Euronet Worldwide",
+      "position": "Senior Web Developer",
+      "startDate": "",
+      "endDate": "",
+      "summary": "Main technologies: Angular 2/9/10",
+      "highlights": [
+        "Angular 2/9/10",
+        "Node.js",
+        "C#",
+        "SQL Server",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "jQuery",
+        "Kendo UI",
+        "Bootstrap",
+        "Selenium",
+        "ActiveBatch",
+        "Git"
+      ]
+    },
+    {
+      "name": "Paradise Solutions El Salvador",
+      "position": "Web Developer",
+      "startDate": "",
+      "endDate": "",
+      "summary": "Main technologies: PHP, Mysql",
+      "highlights": [
+        "PHP",
+        "Mysql",
+        "jQuery",
+        "JavaScript",
+        "Bootstrap",
+        "HTML5",
+        "CSS3",
+        "Adobe Photoshop",
+        "Adobe Dreamweaver"
+      ]
+    },
+    {
+      "name": "Advanced IT Consulting Services Corp ",
+      "position": "IT Consultant",
+      "startDate": "May 2017",
+      "endDate": "February 2018",
+      "summary": "Main technologies: Microsoft Office, Azure, C#, Xamarin, SQL Server",
+      "highlights": [
+        "Microsoft Office",
+        "Azure",
+        "Xamarin",
+        "Android",
+        "C#",
+        "Javascript",
+        "Bootstrap",
+        "HTML5",
+        "CSS3",
+        "SQL Server"
+      ]
+    },
+    {
+      "name": "Veca Airlines",
+      "position": "Project Analyst",
+      "startDate": "July 2014",
+      "endDate": "January 2017",
+      "summary": "Main technologies: Project Management",
+      "highlights": [
+        "Project Management",
+        "Booking Engine Administration"
+      ]
+    },
+    {
+      "name": "Veca Airlines",
+      "position": "System  Analyst",
+      "startDate": "October 2013",
+      "endDate": "July 2014",
+      "summary": "Main technologies: PHP, Mysql, SQL Server",
+      "highlights": [
+        "PHP",
+        "Mysql",
+        "SQL Server",
+        "Windows Server",
+        "Linux",
+        "FTP",
+        "Apache",
+        "IIS",
+        "Project Management",
+        "Booking Engine Administration"
+      ]
+    },
+    {
+      "name": "Transactel El Salvador/Telus International El Salvador",
+      "position": "Web Developer",
+      "startDate": "April 2009",
+      "endDate": "September 2013",
+      "summary": "Main technologies: PHP, Mysql, Javascript, jQuery",
+      "highlights": [
+        "PHP",
+        "Mysql",
+        "Javascript",
+        "jQuery",
+        "Apache",
+        "Linux",
+        "Drupal",
+        "CSS3",
+        "HTML5"
+      ]
+    },
+    {
+      "name": "RT+ Arquitectos",
+      "position": "Webmaster",
+      "startDate": "November 2007",
+      "endDate": "Abril 2009",
+      "summary": "Main technologies: PHP, HTML, Javascript",
+      "highlights": [
+        "PHP",
+        "HTML",
+        "Javascript",
+        "Apache",
+        "Adobe Photoshop"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Ebo Portal",
+      "startDate": "Jul 2021 - Aug 2021",
+      "description": "Is a web portal that offers Epay's distributors the chance to manage financial operations. I was in charge of the creation of the following modules using Angular 10: Automation Rules: CRUD for rules that will be keys for searching in an external database. Automation Staging: Extended CRUD with Master and Children records, that will provide the opportunity to submit multiple payments for approval, that were found using the rules created in the previous module (Automation Rules).",
+      "url": "https://backoffice.epayworldwide.com",
+      "keywords": [
+        "Angular",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "C#",
+        "SQL Server"
+      ],
+      "isActive": true
+    },
+    {
+      "name": "Sodexo",
+      "startDate": "Oct 2020 – Aug 2021",
+      "description": "Epay provides Sodexo a rewards program in which Sodexo managers may order gift cards for their employees through a website. Implementation of multiple requirements for the Sodexo application. Using technologies like AngularJS, Javascript, HTML, JSON, SQL Server.",
+      "url": "https://sodexo.epayworldwide.com",
+      "keywords": [
+        "Angular",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "C#",
+        "SQL Server"
+      ],
+      "isActive": false
+    },
+    {
+      "name": "Webpos",
+      "startDate": "Jul 2020 – Aug 2021",
+      "description": "Implementation of multiple requirements for the Webpos application. Using technologies like AngularJS, Javascript, HTML, JSON, SQL Server.",
+      "url": "https://epaywebpos.epayworldwide.com/",
+      "keywords": [
+        "Angular",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "C#",
+        "SQL Server"
+      ],
+      "isActive": false
+    },
+    {
+      "name": "Unit Testing Automation with Selenium and Test Manager 2015 ",
+      "startDate": "Sep 2020 – Dec 2020",
+      "description": "Unit testing Automation for applications such as Webpos and Sodexo. This was an Internal Application, not exposed to public. The image is a reference, not an actual capture of the working application.",
+      "url": "https://epaywebpos.epayworldwide.com/",
+      "keywords": [
+        "Microsoft Test Manager",
+        "C#",
+        "javascript",
+        "HTML5",
+        "CSS3",
+        "Firefox",
+        "Chrome"
+      ],
+      "isActive": false
+    },
+    {
+      "name": "Signup Portal",
+      "startDate": "Mar 2020 – Jul 2020",
+      "description": "Implementation of multiple requirements for the Signup Portal application in Australia.",
+      "url": "https://epaywebpos.epayworldwide.com/",
+      "keywords": [
+        "Angular2",
+        "C#",
+        "javascript",
+        "HTML5",
+        "CSS3",
+        "SQL Server"
+      ],
+      "isActive": false
+    },
+    {
+      "name": "Paradise Hub",
+      "startDate": "Dec 2019 - Mar 2020",
+      "description": "Web Manager for Internal and External Applications. User Control. Authentication. Categories, Groups and Applications controls.",
+      "url": "https://hub.paradisesolutions.com/",
+      "keywords": [
+        "PHP",
+        "Mysql",
+        "javascript",
+        "HTML5",
+        "CSS3"
+      ],
+      "isActive": false
+    }
+  ]
+  ,
+  "skills": [
+    {
+      "name": "HTML",
+      "level": "Master",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "Markup"
+      ]
+    },
+    {
+      "name": "ASP",
+      "level": "Advanced",
+      "keywords": [
+        "Backend",
+        "Legacy",
+        "Microsoft"
+      ]
+    },
+    {
+      "name": "ActiveBatch",
+      "level": "Familiar",
+      "keywords": [
+        "Automation",
+        "Job Scheduling"
+      ]
+    },
+    {
+      "name": "Adobe Dreamweaver",
+      "level": "Familiar",
+      "keywords": [
+        "IDE",
+        "Frontend Tooling"
+      ]
+    },
+    {
+      "name": "Adobe Photoshop",
+      "level": "Familiar",
+      "keywords": [
+        "Design",
+        "Image Editing"
+      ]
+    },
+    {
+      "name": "Android",
+      "level": "Intermediate",
+      "keywords": [
+        "Mobile Development",
+        "Java/Kotlin"
+      ]
+    },
+    {
+      "name": "Angular",
+      "level": "Master",
+      "keywords": [
+        "Frontend Framework",
+        "TypeScript",
+        "SPA"
+      ]
+    },
+    {
+      "name": "Angular 2/9/10",
+      "level": "Master",
+      "keywords": [
+        "Frontend Framework",
+        "TypeScript",
+        "SPA"
+      ]
+    },
+    {
+      "name": "Angular2",
+      "level": "Master",
+      "keywords": [
+        "Frontend Framework",
+        "TypeScript",
+        "SPA"
+      ]
+    },
+    {
+      "name": "Apache",
+      "level": "Advanced",
+      "keywords": [
+        "Web Server",
+        "DevOps",
+        "Linux"
+      ]
+    },
+    {
+      "name": "Azure",
+      "level": "Advanced",
+      "keywords": [
+        "Cloud Computing",
+        "Deployment",
+        "DevOps"
+      ]
+    },
+    {
+      "name": "Booking Engine Administration",
+      "level": "Intermediate",
+      "keywords": [
+        "E-commerce",
+        "CMS",
+        "Configuration"
+      ]
+    },
+    {
+      "name": "Bootstrap",
+      "level": "Advanced",
+      "keywords": [
+        "Frontend Framework",
+        "CSS",
+        "Responsive Design"
+      ]
+    },
+    {
+      "name": "C#",
+      "level": "Master",
+      "keywords": [
+        "Backend",
+        ".NET",
+        "Microsoft"
+      ]
+    },
+    {
+      "name": "CSS",
+      "level": "Master",
+      "keywords": [
+        "Frontend",
+        "Styling",
+        "Desarrollo Web"
+      ]
+    },
+    {
+      "name": "CSS3",
+      "level": "Master",
+      "keywords": [
+        "Frontend",
+        "Styling",
+        "Modern CSS"
+      ]
+    },
+    {
+      "name": "Chrome",
+      "level": "Advanced",
+      "keywords": [
+        "Browser",
+        "Developer Tools",
+        "Debugging"
+      ]
+    },
+    {
+      "name": "Drupal",
+      "level": "Intermediate",
+      "keywords": [
+        "CMS",
+        "PHP"
+      ]
+    },
+    {
+      "name": "FTP",
+      "level": "Familiar",
+      "keywords": [
+        "File Transfer",
+        "Deployment"
+      ]
+    },
+    {
+      "name": "Firefox",
+      "level": "Advanced",
+      "keywords": [
+        "Browser",
+        "Developer Tools",
+        "Debugging"
+      ]
+    },
+    {
+      "name": "Git",
+      "level": "Master",
+      "keywords": [
+        "Version Control",
+        "Collaboration",
+        "DevOps"
+      ]
+    },
+    {
+      "name": "HTML4",
+      "level": "Familiar",
+      "keywords": [
+        "Legacy",
+        "Markup"
+      ]
+    },
+    {
+      "name": "HTML5",
+      "level": "Master",
+      "keywords": [
+        "Markup",
+        "Web Standards",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "IIS",
+      "level": "Advanced",
+      "keywords": [
+        "Web Server",
+        "Microsoft",
+        "Deployment"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "level": "Master",
+      "keywords": [
+        "Frontend",
+        "Backend",
+        "Programming Language"
+      ]
+    },
+    {
+      "name": "Javascript",
+      "level": "Master",
+      "keywords": [
+        "Frontend",
+        "Backend",
+        "Programming Language"
+      ]
+    },
+    {
+      "name": "Kendo UI",
+      "level": "Intermediate",
+      "keywords": [
+        "UI Library",
+        "Telerik",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "Linux",
+      "level": "Advanced",
+      "keywords": [
+        "Operating System",
+        "Server Admin",
+        "Shell Scripting"
+      ]
+    },
+    {
+      "name": "Microsoft Office",
+      "level": "Intermediate",
+      "keywords": [
+        "Productivity",
+        "Documentation"
+      ]
+    },
+    {
+      "name": "Microsoft Test Manager",
+      "level": "Intermediate",
+      "keywords": [
+        "Testing",
+        "QA",
+        "Microsoft"
+      ]
+    },
+    {
+      "name": "Mysql",
+      "level": "Advanced",
+      "keywords": [
+        "Database",
+        "SQL",
+        "Relational"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "level": "Master",
+      "keywords": [
+        "Backend",
+        "JavaScript",
+        "Runtime"
+      ]
+    },
+    {
+      "name": "Oracle",
+      "level": "Advanced",
+      "keywords": [
+        "Database",
+        "SQL",
+        "Enterprise"
+      ]
+    },
+    {
+      "name": "PHP",
+      "level": "Advanced",
+      "keywords": [
+        "Backend",
+        "Web Development"
+      ]
+    },
+    {
+      "name": "Project Management",
+      "level": "Advanced",
+      "keywords": [
+        "Soft Skill",
+        "Agile",
+        "Scrum"
+      ]
+    },
+    {
+      "name": "SQL Server",
+      "level": "Advanced",
+      "keywords": [
+        "Database",
+        "Microsoft",
+        "T-SQL"
+      ]
+    },
+    {
+      "name": "Selenium",
+      "level": "Advanced",
+      "keywords": [
+        "Testing",
+        "Automation",
+        "QA"
+      ]
+    },
+    {
+      "name": "Telerik",
+      "level": "Intermediate",
+      "keywords": [
+        "UI Library",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "level": "Master",
+      "keywords": [
+        "Programming Language",
+        "Superset",
+        "Strong Typing"
+      ]
+    },
+    {
+      "name": "VB.net",
+      "level": "Intermediate",
+      "keywords": [
+        "Backend",
+        ".NET",
+        "Legacy"
+      ]
+    },
+    {
+      "name": "Windows Server",
+      "level": "Advanced",
+      "keywords": [
+        "Operating System",
+        "Server Admin",
+        "Microsoft"
+      ]
+    },
+    {
+      "name": "Xamarin",
+      "level": "Intermediate",
+      "keywords": [
+        "Mobile Development",
+        "C#",
+        "Cross-platform"
+      ]
+    },
+    {
+      "name": "jQuery",
+      "level": "Advanced",
+      "keywords": [
+        "JavaScript Library",
+        "DOM Manipulation",
+        "Legacy"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "",
+      "area": "",
+      "studyType": "",
+      "startDate": "",
+      "endDate": ""
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Professional"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Native"
+    }
+  ]
+}
